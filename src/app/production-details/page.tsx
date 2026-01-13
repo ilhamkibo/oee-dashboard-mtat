@@ -1,0 +1,167 @@
+import MachineCardMinimal from "@/src/components/machine-details/MachineCardMinimalist";
+import { MachineCardData } from "@/src/types/machine-types";
+
+const data: MachineCardData[] = [
+  {
+    name: "Machine A",
+    model: "APX-A",
+    status: "running",
+    totalQty: 10,
+    okQty: 8,
+    ngQty: 2,
+    runningTime: "07:31:00",
+    offTime: "00:00:00",
+  },
+  {
+    name: "Machine B",
+    model: "APX-B",
+    status: "off",
+    totalQty: 10,
+    okQty: 8,
+    ngQty: 2,
+    runningTime: "00:00:00",
+    offTime: "00:00:00",
+  },
+  {
+    name: "Machine C",
+    model: "APX-C",
+    status: "running",
+    totalQty: 10,
+    okQty: 8,
+    ngQty: 2,
+    runningTime: "00:00:00",
+    offTime: "00:00:00",
+  },
+  {
+    name: "Machine D",
+    model: "APX-D",
+    status: "off",
+    totalQty: 10,
+    okQty: 8,
+    ngQty: 2,
+    runningTime: "00:00:00",
+    offTime: "00:00:00",
+  },
+  {
+    name: "Machine E",
+    model: "APX-E",
+    status: "running",
+    totalQty: 10,
+    okQty: 8,
+    ngQty: 2,
+    runningTime: "00:00:00",
+    offTime: "00:00:00",
+  },
+  {
+    name: "Machine F",
+    model: "APX-F",
+    status: "off",
+    totalQty: 10,
+    okQty: 8,
+    ngQty: 2,
+    runningTime: "00:00:00",
+    offTime: "00:00:00",
+  },
+  {
+    name: "Machine G",
+    model: "APX-G",
+    status: "running",
+    totalQty: 10,
+    okQty: 8,
+    ngQty: 2,
+    runningTime: "00:00:00",
+    offTime: "00:00:00",
+  },
+  {
+    name: "Machine H",
+    model: "APX-H",
+    status: "off",
+    totalQty: 10,
+    okQty: 8,
+    ngQty: 2,
+    runningTime: "00:00:00",
+    offTime: "00:00:00",
+  },
+  {
+    name: "Machine I",
+    model: "APX-I",
+    status: "running",
+    totalQty: 10,
+    okQty: 8,
+    ngQty: 2,
+    runningTime: "00:00:00",
+    offTime: "00:00:00",
+  },
+  {
+    name: "Machine J",
+    model: "APX-J",
+    status: "off",
+    totalQty: 10,
+    okQty: 8,
+    ngQty: 2,
+    runningTime: "00:00:00",
+    offTime: "00:00:00",
+  },
+  {
+    name: "Machine K",
+    model: "APX-K",
+    status: "running",
+    totalQty: 10,
+    okQty: 8,
+    ngQty: 2,
+    runningTime: "00:00:00",
+    offTime: "00:00:00",
+  },
+  {
+    name: "Machine L",
+    model: "APX-L",
+    status: "off",
+    totalQty: 10,
+    okQty: 8,
+    ngQty: 2,
+    runningTime: "00:00:00",
+    offTime: "00:00:00",
+  },
+  {
+    name: "Machine M",
+    model: "APX-M",
+    status: "running",
+    totalQty: 10,
+    okQty: 8,
+    ngQty: 2,
+    runningTime: "00:00:00",
+    offTime: "00:00:00",
+  },
+  {
+    name: "Machine N",
+    model: "APX-N",
+    status: "off",
+    totalQty: 10,
+    okQty: 8,
+    ngQty: 2,
+    runningTime: "00:00:00",
+    offTime: "00:00:00",
+  },
+  {
+    name: "Machine O",
+    model: "APX-N",
+    status: "off",
+    totalQty: 10,
+    okQty: 8,
+    ngQty: 2,
+    runningTime: "00:00:00",
+    offTime: "00:00:00",
+  },
+];
+export default function ProductionDetailsPage() {
+  return (
+    <div className="p-4">
+      <div className="mt-4 grid gap-4 grid-cols-1 md:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 ">
+        {/* <div className="mt-4 grid gap-4 grid-cols-[repeat(auto-fit,minmax(240px,1fr))]"> */}
+        {data.map((item) => (
+          <MachineCardMinimal key={item.name} {...item} />
+        ))}
+      </div>
+    </div>
+  );
+}
